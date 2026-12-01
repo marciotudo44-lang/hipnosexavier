@@ -2,10 +2,10 @@
     --primary: #3b82f6; /* Azul Confiança */
     --secondary: #8b5cf6; /* Roxo Mente */
     --accent: #22c55e; /* Verde Cura */
-    --dark: #050505;
-    --card: #111111;
-    --text: #ffffff;
-    --text-muted: #a1a1aa;
+    --dark: #1e3a25; /* Verde escuro fundo */
+    --card: #2d4a38; /* Verde médio card */
+    --text: #e8f5f0; /* Texto claro off-white */
+    --text-muted: #a8d5c7; /* Texto muted verde claro */
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
